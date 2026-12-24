@@ -7,7 +7,7 @@ Refer to the [documentation](https://lazyvim.github.io/installation) to get star
 
 - nvim: `brew install nvim`
 - ripgrep: `brew install ripgrep`
-- *optional* - lazygit: `brew install jesseduffield/lazygit/lazygit`
+- _optional_ - lazygit: ``
 
 ## Install
 
